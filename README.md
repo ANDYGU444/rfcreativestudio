@@ -59,6 +59,13 @@ python3 -m http.server 8000
 | Preguntas frecuentes | Sección `id="preguntas"` (elementos `<details>`) |
 | Colores de marca | Bloque `:root` al inicio del `<style>` |
 
+## Logo principal
+
+Desde diciembre de 2026, el **logo principal de RF es el de fuego**:
+- `logos/rf-fuego.webp` se usa en el encabezado, el pie de página y el sello "Hecho por RF", con una respiración suave de la llama hecha en CSS (`.rf-fire`, se desactiva con `prefers-reduced-motion`).
+- `favicon.png` y `apple-touch-icon.png` son la versión de fuego para la pestaña y para iPhone/iPad.
+- En la portada, el recorrido del logo empieza y termina en el estilo Fuego (`ORDER[0] = 5` en `gl/engine.js`), con su animación viva. El Original pasa a ser el segundo estilo del recorrido.
+
 ## Cómo funciona el logo interactivo
 
 En el inicio, cada toque cambia el logo al siguiente estilo. Hay **24 estilos animados** y, después del último, vuelve al original.

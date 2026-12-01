@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RF Creative Studio</title>
 <meta name="description" content="RF Creative Studio: sitios web, identidad de marca, publicidad digital y manejo de redes sociales en Costa Rica. Ideas que conectan.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#05060B">
 <meta property="og:title" content="RF Creative Studio">
 <meta property="og:description" content="Sitios web, identidad de marca, publicidad digital y redes sociales. Ideas que conectan.">
@@ -56,6 +57,11 @@ p{margin:0}
 .nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .brand svg{width:58px;height:34px}
+/* logo principal: fuego, con una respiración suave de la llama */
+.rf-fire{display:block;width:auto;height:44px;margin:-6px -4px;animation:flame 2.8s ease-in-out infinite}
+.foot-bottom .made .rf-fire{display:inline-block;height:24px;margin:-4px 2px;vertical-align:middle}
+@keyframes flame{0%,100%{filter:brightness(1) saturate(1)}50%{filter:brightness(1.16) saturate(1.12) drop-shadow(0 0 6px rgba(255,110,50,.4))}}
+@media (prefers-reduced-motion:reduce){.rf-fire{animation:none}}
 .brand-txt{display:flex;flex-direction:column;line-height:1}
 .brand-txt b{font-size:22px;font-weight:800;letter-spacing:.01em}
 .brand-txt small{font-size:8.5px;font-weight:500;letter-spacing:.24em;margin-top:4px}
@@ -605,7 +611,7 @@ html:not(.anim) .sign::after{transform:rotate(-4deg)}
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#inicio" aria-label="RF Creative Studio, ir al inicio">
-      <svg aria-hidden="true"><use href="#rf"/></svg>
+      <img class="rf-fire" src="logos/rf-fuego.webp" alt="" width="733" height="464">
       <span class="brand-txt"><b>RF</b><small>CREATIVE STUDIO</small></span>
     </a>
     <button class="menu-btn" id="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
@@ -643,7 +649,8 @@ html:not(.anim) .sign::after{transform:rotate(-4deg)}
         <button class="logo-btn" id="logo-btn" type="button" aria-label="Ver otra versión del logo de RF">
           <span class="stage" id="logo-stage">
             <!-- 1 · orig -->
-            <span data-in="i-assemble" data-out="o-blur" class="lv on" data-name="Original">
+            <span data-in="i-rise" data-out="o-blur" class="lv lv-img on" data-name="Fuego"><img src="logos/rf-10.webp" alt="" decoding="async"></span>
+            <span data-in="i-assemble" data-out="o-blur" class="lv" data-name="Original">
               <svg viewBox="60 45 810 470" aria-hidden="true">
                 <path class="piece p1" fill="url(#b2)" d="M548 165Q520 290 400 320L250 330Q160 345 120 400L72 505L70 390Q90 300 200 245L330 207Q440 192 505 178Z"/>
                 <path class="piece p2" fill="url(#lg)" opacity=".94" d="M265 255L395 318L630 505L445 505Z"/>
@@ -728,7 +735,7 @@ html:not(.anim) .sign::after{transform:rotate(-4deg)}
               </svg>
             </span>
             <!-- 16 · N10 -->
-            <span data-in="i-rise" data-out="o-blur" class="lv lv-img" data-name="Fuego"><img data-src="logos/rf-10.webp" alt="" decoding="async"></span>
+            
             <!-- 17 · riso -->
             <span data-in="i-riso" data-out="o-blur" class="lv lv-riso lv-card" data-name="Risografía"><span class="card" style="background:#F2EDE4"><svg viewBox="30 20 870 520" aria-hidden="true"><defs><pattern id="xDots" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="5.5" cy="5.5" r="3.4" fill="#2F2BFF"/></pattern></defs>
 <g class="ra"><g transform="translate(-9 6)" style="mix-blend-mode:multiply"><path fill="#FF4FA3" d="M548 165Q520 290 400 320L250 330Q160 345 120 400L72 505L70 390Q90 300 200 245L330 207Q440 192 505 178Z"/><path fill="#FF4FA3" d="M265 255L395 318L630 505L445 505Z"/><path fill="#FF4FA3" d="M108 205L218 75Q232 58 255 57L570 52Q575 120 548 165L500 172Q300 178 108 205Z"/><path fill="#FF4FA3" d="M650 55L860 55L800 165L605 165Z"/><path fill="#FF4FA3" d="M600 215L775 215L700 325L530 325Z"/></g></g>
@@ -1083,7 +1090,7 @@ html:not(.anim) .sign::after{transform:rotate(-4deg)}
     <div class="foot" data-stagger>
       <div>
         <a class="brand" href="#inicio" aria-label="RF Creative Studio, ir al inicio">
-          <svg aria-hidden="true"><use href="#rf"/></svg>
+          <img class="rf-fire" src="logos/rf-fuego.webp" alt="" width="733" height="464">
           <span class="brand-txt"><b>RF</b><small>CREATIVE STUDIO</small></span>
         </a>
         <p>Diseño. Tecnología. Resultados. Sitios web, marcas y publicidad desde Costa Rica.</p>
@@ -1099,7 +1106,7 @@ html:not(.anim) .sign::after{transform:rotate(-4deg)}
     </div>
     <div class="foot-bottom">
       <span>© 2026 RF Creative Studio. Todos los derechos reservados.</span>
-      <span class="made">Hecho por <svg aria-hidden="true"><use href="#rf"/></svg><b>RF</b></span>
+      <span class="made">Hecho por <img class="rf-fire" src="logos/rf-fuego.webp" alt="" width="733" height="464"><b>RF</b></span>
     </div>
   </div>
 </footer>
