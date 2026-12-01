@@ -66,6 +66,8 @@ Desde diciembre de 2026, el **logo principal de RF es el de fuego**:
 - `favicon.png` y `apple-touch-icon.png` son la versión de fuego para la pestaña y para iPhone/iPad.
 - En la portada, el recorrido del logo empieza y termina en el estilo Fuego (`ORDER[0] = 5` en `gl/engine.js`), con su animación viva. El Original pasa a ser el segundo estilo del recorrido.
 
+> **Al cambiar `gl/engine.js`:** actualizar el número `?v=` de su `<script>` en `index.html` (por ejemplo, con los primeros 8 caracteres de `git hash-object gl/engine.js`). Si no se actualiza, los navegadores que ya visitaron la página siguen usando el motor viejo que tienen guardado.
+
 ## Cómo funciona el logo interactivo
 
 En el inicio, cada toque cambia el logo al siguiente estilo. Hay **24 estilos animados** y, después del último, vuelve al original.
